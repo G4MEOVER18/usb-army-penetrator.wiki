@@ -60,7 +60,18 @@ Dieser Fork ergänzt:
 
 ## Schnellstart
 
-### Voraussetzungen
+### Fertige Firmware (empfohlen)
+
+Vorkompilierte, flashfertige Images für 5 Boards (LilyGo T-Dongle S3, CYD, Generic ESP32-S3, M5 AtomS3U, Waveshare ESP32-S3 1.47") gibt es unter [**Releases**](https://github.com/G4MEOVER18/usb-army-penetrator/releases/latest). Jedes `*_merged.bin` an Offset `0x0` flashen:
+
+```bash
+# ESP32-S3-Boards:
+esptool.py --chip esp32s3 write_flash 0x0 <merged.bin>
+# CYD (klassisches ESP32):
+esptool.py --chip esp32   write_flash 0x0 <merged.bin>
+```
+
+### Selbst bauen — Voraussetzungen
 
 - [Visual Studio Code](https://code.visualstudio.com/) + [PlatformIO-Extension](https://platformio.org/install/ide?install=vscode)
 - Oder PlatformIO Core CLI: `pip install platformio`
